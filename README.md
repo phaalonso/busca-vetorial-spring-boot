@@ -1,4 +1,4 @@
-# Rinha de Backend — Spring Boot
+# Busca vetorial - Spring Boot (Rinha de backend)
 
 Solução em **Spring Boot 3 / Java 19** para a **Rinha de Backend**: uma API de cadastro de pessoas com busca textual, feita para aguentar teste de carga.
 
